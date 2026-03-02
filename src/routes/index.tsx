@@ -1,10 +1,10 @@
 import { createBrowserRouter } from "react-router-dom";
-import Layout from "../components/layout";
-import Home from "../pages/home";
-import Shop from "../pages/shop";
-import NotFound from "../pages/notFound";
-import About from "../pages/about";
-import Journal from "../pages/journal";
+import Layout from "../layout/layout-client";
+import Home from "../pages/client/home";
+import Shop from "../pages/client/shop";
+import NotFound from "../pages/client/notFound";
+import About from "../pages/client/about";
+import Journal from "../pages/client/journal";
 
 const router = createBrowserRouter([
   {

@@ -1,6 +1,6 @@
 import { NavLink, Outlet } from "react-router-dom";
 
-function Layout() {
+function LayoutClient() {
   return (
     <div className="min-h-screen bg-[#36D995] text-black selection:bg-[#36D995] selection:text-white">
       <header className="relative z-10 px-60 bg-[#ffffff] h-[10vh] w-full flex gap-10 justify-start items-center shadow-xl shadow-[#22262a0c] hover:shadow-[#36d9952d] transition-all duration-300 ease-in-out">
@@ -93,4 +93,4 @@ function Layout() {
   );
 }
 
-export default Layout;
+export default LayoutClient;
