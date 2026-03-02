@@ -1,6 +1,6 @@
-import AvatarGroup from "../components/avatarGroup";
-import CategoryCard from "../components/categoryCard";
-import Rating from "../components/rating";
+import AvatarGroup from "../../components/avatar-group";
+import CategoryCard from "../../components/category-card";
+import Rating from "../../components/rating";
 
 function Home() {
   return (
@@ -117,6 +117,23 @@ function Home() {
             icon="sunny"
             label="Summer"
           />
+        </div>
+      </section>
+      <section className="h-[30vh] w-full flex flex-col">
+        <div className="w-full h-[30%] flex flex-row justify-between items-center">
+          <div className="font-bold text-2xl">Trending Now</div>
+          <div className="flex flex-row gap-2">
+            <div className="rounded-full border w-10 h-10 flex justify-center items-center hover:cursor-pointer hover:bg-[#36D995] select-none hover:text-white transition-all duration-300">
+              <span className="material-symbols-outlined">
+                arrow_back_ios_new
+              </span>
+            </div>
+            <div className="rounded-full border w-10 h-10 flex justify-center items-center hover:cursor-pointer hover:bg-[#36D995] select-none hover:text-white transition-all duration-300">
+              <span className="material-symbols-outlined">
+                arrow_forward_ios
+              </span>
+            </div>
+          </div>
         </div>
       </section>
     </div>
